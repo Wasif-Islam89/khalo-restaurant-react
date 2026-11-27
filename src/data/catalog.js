@@ -695,4 +695,38 @@ export const HOME_QUICK_VIEW_CATALOG = {
       { name: 'With Vanilla Ice Cream', sub: 'Served a la mode', price: 690 },
     ],
   },
+  'white-chicken-handi': {
+    id: 'white-chicken-handi',
+    title: 'Creamy White Chicken Handi',
+    price: 1280,
+    image:
+      'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&auto=format&fit=crop&q=80',
+    description:
+      'Boneless chicken cubes cooked in a velvet cashew paste, fresh dairy malai, crushed white peppers, and mild green cardamoms.',
+    rating: 4.9,
+    reviews: '890',
+    prepTime: '25-35 min',
+    spiceLevel: 'Mild',
+    portions: [
+      { name: 'Regular Clay Handi', sub: 'Serves 2 persons', price: 1280 },
+      { name: 'Large Clay Handi', sub: 'Serves 4 persons', price: 2390 },
+    ],
+  },
+  'beef-bihari-boti': {
+    id: 'beef-bihari-boti',
+    title: 'Charcoal Beef Bihari Boti',
+    price: 640,
+    image:
+      'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&auto=format&fit=crop&q=80',
+    description:
+      'Melt-in-mouth beef strips marinated in raw papaya, mustard oil, and freshly ground Bihari spices, grilled until charred and tender.',
+    rating: 4.9,
+    reviews: '860',
+    prepTime: '25-30 min',
+    spiceLevel: 'Spicy',
+    portions: [
+      { name: 'Single Plate', sub: 'Served with Puri Paratha', price: 640 },
+      { name: 'Double Plate', sub: 'Served with 2 Puri Parathas', price: 1240 },
+    ],
+  },
 };

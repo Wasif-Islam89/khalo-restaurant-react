@@ -1685,14 +1685,24 @@ ul {
 }
 
 @media (min-width: 640px) {
-  .dish-grid {
+  .dish-grid,
+  .popular-section .dish-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .popular-section .dish-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
 @media (min-width: 1100px) {
   .dish-grid {
     grid-template-columns: repeat(4, 1fr);
+  }
+  .popular-section .dish-grid {
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -3171,6 +3181,78 @@ ul {
 
 .cta-form-msg.is-error {
   color: #5f1900;
+}
+
+.cta-plate-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+}
+
+@media (min-width: 1024px) {
+  .cta-plate-wrap {
+    justify-self: end;
+  }
+}
+
+.cta-plate-ring {
+  position: relative;
+  width: 210px;
+  height: 210px;
+  padding: 10px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #ffffff 0%, #fff3ec 100%);
+  box-shadow:
+    0 24px 48px -12px rgba(95, 25, 0, 0.42),
+    inset 0 2px 6px rgba(255, 255, 255, 0.9),
+    0 0 0 8px rgba(255, 255, 255, 0.18);
+  transition: transform 0.4s var(--ease-out);
+}
+
+@media (min-width: 768px) {
+  .cta-plate-ring {
+    width: 245px;
+    height: 245px;
+    padding: 12px;
+  }
+}
+
+.cta-card:hover .cta-plate-ring {
+  transform: rotate(4deg) scale(1.03);
+}
+
+.cta-plate-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.cta-plate-tag {
+  position: absolute;
+  bottom: 8px;
+  left: -10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-full);
+  background: var(--midnight-bg);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 700;
+  box-shadow: 0 10px 24px -6px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.cta-plate-tag .material-symbols-outlined {
+  font-size: 16px;
+  color: #ffb347;
 }
 
 .cta-badges {

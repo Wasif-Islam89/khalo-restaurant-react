@@ -111,8 +111,15 @@ export function OrderProvider({ children }) {
         setActiveOrders(loadActiveOrdersFromStorage());
       }
     }
+    function handleSessionReset() {
+      setActiveOrders([]);
+    }
     window.addEventListener('storage', handleStorage);
-    return () => window.removeEventListener('storage', handleStorage);
+    window.addEventListener('khalo:session-reset', handleSessionReset);
+    return () => {
+      window.removeEventListener('storage', handleStorage);
+      window.removeEventListener('khalo:session-reset', handleSessionReset);
+    };
   }, []);
 
   return (

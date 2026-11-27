@@ -47,6 +47,16 @@ function loadInitialCurrentUser() {
   return stored && typeof stored === 'object' ? sanitizeAvatar(stored) : null;
 }
 
+function clearSessionOrderAndCart() {
+  removeStorageKey(STORAGE_KEYS.CART);
+  removeStorageKey(STORAGE_KEYS.APPLIED_PROMO);
+  removeStorageKey(STORAGE_KEYS.ACTIVE_ORDER);
+  removeStorageKey(STORAGE_KEYS.ACTIVE_ORDERS);
+  if (typeof window !== 'undefined') {
+    window.dispatchEvent(new CustomEvent('khalo:session-reset'));
+  }
+}
+
 export function AuthProvider({ children }) {
   const [users, setUsers] = useState(loadInitialUsers);
   const [currentUser, setCurrentUser] = useState(loadInitialCurrentUser);
@@ -97,6 +107,7 @@ export function AuthProvider({ children }) {
     const nextUsers = [...currentList, newUser];
     writeStorageJSON(STORAGE_KEYS.USERS, nextUsers);
     writeStorageJSON(STORAGE_KEYS.CURRENT_USER, newUser);
+    clearSessionOrderAndCart();
     setUsers(nextUsers);
     setCurrentUser(newUser);
 
@@ -152,6 +163,7 @@ export function AuthProvider({ children }) {
       }
 
       writeStorageJSON(STORAGE_KEYS.CURRENT_USER, sanitized);
+      clearSessionOrderAndCart();
       setCurrentUser(sanitized);
       return { ok: true, user: sanitized };
     },
@@ -160,6 +172,7 @@ export function AuthProvider({ children }) {
 
   const logout = useCallback(() => {
     removeStorageKey(STORAGE_KEYS.CURRENT_USER);
+    clearSessionOrderAndCart();
     setCurrentUser(null);
   }, []);
 

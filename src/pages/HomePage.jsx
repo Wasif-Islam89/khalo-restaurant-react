@@ -69,6 +69,34 @@ const POPULAR_DISHES = [
     badgeText: 'Free Delivery',
     badgeIcon: 'truck',
   },
+  {
+    id: 'white-chicken-handi',
+    title: 'Creamy White Chicken Handi',
+    restaurant: 'Bundoo Khan • Saddar',
+    rating: '4.9',
+    reviews: '(890+ reviews)',
+    time: '25-35 mins',
+    price: 1280,
+    image:
+      'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=800&auto=format&fit=crop&q=80',
+    badgeClass: 'dish-badge--default',
+    badgeText: "Chef's Special",
+    badgeIcon: 'flame',
+  },
+  {
+    id: 'beef-bihari-boti',
+    title: 'Charcoal Beef Bihari Boti',
+    restaurant: 'Mirchi 360 • Gulshan',
+    rating: '4.9',
+    reviews: '(860+ reviews)',
+    time: '25-30 mins',
+    price: 640,
+    image:
+      'https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800&auto=format&fit=crop&q=80',
+    badgeClass: 'dish-badge--bestseller',
+    badgeText: 'Bestseller',
+    badgeIcon: 'bolt',
+  },
 ];
 
 const MIDNIGHT_DISHES = [
@@ -342,16 +370,6 @@ export default function HomePage() {
       text: "Shukriya! You're on the list — deals coming your way",
     });
     setNewsletterEmail('');
-  };
-
-  const handleStoreClick = (e) => {
-    e.preventDefault();
-    showToast({
-      type: 'info',
-      title: 'KhaLo Mobile App',
-      desc: 'Our official iOS & Android apps will launch very soon across Karachi!',
-      icon: 'smartphone',
-    });
   };
 
   // Active order ETA calculation
@@ -1112,37 +1130,19 @@ export default function HomePage() {
                   )}
                 </p>
               </div>
-              <div className="cta-badges">
-                <a
-                  href="#appstore"
-                  className="store-btn"
-                  id="cta-appstore"
-                  aria-label="Download on the App Store"
-                  onClick={handleStoreClick}
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.87-.76-1.47.02-2.83.86-3.59 2.18-1.53 2.66-.39 6.6 1.1 8.76.73 1.06 1.6 2.24 2.73 2.2 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.41 1.2-2.47-.03-.01-2.3-.88-2.32-3.5zM14.2 6.14c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.55 1.31-.56.65-1.05 1.68-.92 2.67.97.08 1.96-.49 2.57-1.22z" />
-                  </svg>
-                  <span>
-                    <small>Download on the</small>
-                    <strong>App Store</strong>
-                  </span>
-                </a>
-                <a
-                  href="#playstore"
-                  className="store-btn"
-                  id="cta-playstore"
-                  aria-label="Get it on Google Play"
-                  onClick={handleStoreClick}
-                >
-                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l9.7-9.7L3.6 2.3zm10.8 10.8 2.7 2.7-11.4 6.5 8.7-9.2zm0-2.2L5.7 1.7l11.4 6.5-2.7 2.7zm3.9 3.9-3-3 3-3 3.4 1.9c1 .6 1 1.6 0 2.2l-3.4 1.9z" />
-                  </svg>
-                  <span>
-                    <small>Get it on</small>
-                    <strong>Google Play</strong>
-                  </span>
-                </a>
+              <div className="cta-plate-wrap" aria-hidden="true">
+                <div className="cta-plate-ring">
+                  <img
+                    src={resolveAssetPath('Special Shahi Dum Biryani.jpg')}
+                    alt=""
+                    className="cta-plate-img"
+                    loading="lazy"
+                  />
+                </div>
+                <span className="cta-plate-tag">
+                  <span className="material-symbols-outlined">local_fire_department</span>
+                  Fresh &amp; Hot
+                </span>
               </div>
             </div>
           </div>

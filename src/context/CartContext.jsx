@@ -267,8 +267,16 @@ export function CartProvider({ children }) {
         setAppliedPromo(loadPromoFromStorage());
       }
     }
+    function handleSessionReset() {
+      setCart([]);
+      setAppliedPromo('');
+    }
     window.addEventListener('storage', handleStorage);
-    return () => window.removeEventListener('storage', handleStorage);
+    window.addEventListener('khalo:session-reset', handleSessionReset);
+    return () => {
+      window.removeEventListener('storage', handleStorage);
+      window.removeEventListener('khalo:session-reset', handleSessionReset);
+    };
   }, []);
 
   return (
