@@ -1,0 +1,120 @@
+﻿/* KhaLo Design Tokens (ported verbatim from css/home.css) */
+
+:root {
+  /* ----- Typography ----- */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-size-xs: 0.625rem;
+  /* 10px */
+  --font-size-sm: 0.75rem;
+  /* 12px */
+  --font-size-md: 0.8125rem;
+  /* 13px */
+  --font-size-base: 15px;
+  /* 15px */
+  --font-size-lg: 1rem;
+  /* 16px */
+  --font-size-xl: 1.125rem;
+  /* 18px */
+  --font-size-2xl: 1.25rem;
+  /* 20px */
+  --font-size-3xl: 1.375rem;
+  /* 22px */
+
+  /* ----- Primary Palette (Terracotta & Vibrant Orange) ----- */
+  --primary: #ab3500;
+  --primary-hover: #8f2c00;
+  --primary-container: #ff6b35;
+  --primary-gradient: linear-gradient(135deg, #ff6b35, #ff8f63);
+  --on-primary: #ffffff;
+  --on-primary-container: #5f1900;
+  --primary-fixed: #ffdbd0;
+  --primary-fixed-dim: #ffb59d;
+  --primary-tint-light: #fff2e8;
+  --primary-tint-hover: #ffede2;
+
+  /* ----- Secondary Palette (Warm Amber & Gold) ----- */
+  --secondary: #7b5800;
+  --secondary-container: #fdc656;
+  --on-secondary: #ffffff;
+  --on-secondary-container: #735200;
+  --secondary-fixed: #ffdea4;
+  --on-secondary-fixed: #261900;
+  --star-gold: #f5a623;
+  --star-dark: #b45309;
+
+  /* ----- Tertiary Palette (Emerald & Fresh Mint) ----- */
+  --tertiary: #006d3d;
+  --tertiary-container: #51ab74;
+  --tertiary-fixed: #9af6b8;
+  --on-tertiary-fixed: #00210f;
+  --tertiary-tint: rgba(154, 246, 184, 0.45);
+
+  /* ----- Neutral Canvas & Warm Light Surfaces ----- */
+  --surface: #fbf9f8;
+  --surface-body: #fcf9f8;
+  --surface-dim: #dcd9d9;
+  --surface-container: #f4f1f0;
+  --surface-container-low: #fdfaf9;
+  --surface-container-high: #eae7e7;
+  --surface-container-lowest: #ffffff;
+  --surface-variant: #e5e2e1;
+  --surface-warm: #fff8f2;
+  --surface-warm-card: #fffcfb;
+
+  /* ----- Text & Content Hierarchy ----- */
+  --text-body: #1c1b1b;
+  --text-title: #1a1919;
+  --text-dark: #171717;
+  --text-nav: #3a2e29;
+  --text-muted: #594139;
+  --text-caption: #8a7a72;
+  --text-subtle: #8d7168;
+
+  /* ----- Semantic Mapping to Original Tokens ----- */
+  --on-surface: #1a1919;
+  --on-surface-variant: #594139;
+  --outline: #8d7168;
+  --outline-variant: #e1bfb5;
+  --border-warm: #f1e2d6;
+
+  /* ----- Dark Midnight Theme Tokens ----- */
+  --midnight-bg: #1c1714;
+  --midnight-bg-darker: #0a0a0a;
+  --midnight-card-bg: rgba(255, 255, 255, 0.05);
+  --midnight-card-border: rgba(255, 255, 255, 0.1);
+  --midnight-text: #ffffff;
+  --midnight-text-muted: rgba(255, 255, 255, 0.72);
+  --midnight-text-subtle: rgba(255, 255, 255, 0.6);
+
+  /* ----- Multi-Stop Brand Accent Gradient ----- */
+  --accent-gradient: linear-gradient(90deg, #ff6b35, #fdc656, #51ab74);
+
+  /* ----- Elevation & Shadows ----- */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 20px 40px -8px rgba(255, 107, 53, 0.15);
+  --shadow-card: 0 24px 48px -16px rgba(171, 53, 0, 0.22), 0 6px 14px rgba(0, 0, 0, 0.05);
+  --shadow-navbar: 0 6px 20px -12px rgba(171, 53, 0, 0.18);
+  --shadow-btn: 0 14px 28px -10px rgba(255, 107, 53, 0.6), 0 4px 8px rgba(171, 53, 0, 0.1);
+
+  /* ----- Radii & Spacing Metrics ----- */
+  --radius-xs: 0.25rem;
+  /* 4px */
+  --radius-sm: 0.5rem;
+  /* 8px */
+  --radius-md: 1rem;
+  /* 16px */
+  --radius-lg: 1.5rem;
+  /* 24px */
+  --radius-xl: 2rem;
+  /* 32px */
+  --radius-full: 9999px;
+
+  --navbar-height: 72px;
+  --container-max: 80rem;
+  /* 1280px */
+
+  /* ----- Motion & Transitions ----- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
